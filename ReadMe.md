@@ -1,10 +1,14 @@
 # KI Zettelkasten
 
-The AI [Zettelkasten](https://de.wikipedia.org/wiki/Zettelkasten) in our GitLab group serves as a central repository for all permanent notes, personal journals and planning issues related to our AI projects. It's a dynamic and interconnected system that uses AI to organise and connect ideas, fostering deeper understanding and innovative solutions. This digital archive not only stores valuable information, but also intelligently suggests connections and insights, enhancing the creative process of AI experimentation. It's an essential tool for documenting progress, brainstorming and strategising, ensuring a cohesive and efficient workflow in our AI explorations.
+The AI [Zettelkasten](https://de.wikipedia.org/wiki/Zettelkasten) in our GitLab group serves as a central repository for all permanent notes, personal journals and planning issues related to my AI projects. It's a dynamic and interconnected system that uses AI to organise and connect ideas, fostering deeper understanding and innovative solutions. This digital archive not only stores valuable information, but also intelligently suggests connections and insights, enhancing the creative process of AI experimentation. It's an essential tool for documenting progress, brainstorming and strategising, ensuring a cohesive and efficient workflow in our AI explorations.
 
 - What can ML help with?
 
 > ML is the System 1 of your brain if you follow "Thinking SLow and Fast" of Daniel K.. If a human can solve the taks within a few seconds or fast, you will be able to automise this with ML and supervised learning.
+
+## Goals with this Project
+
+I want to become an AI/KI/MLOps Poweruser, Solutionbuilder and get a foundational Understanmding of the technology enabling all of it.
 
 ## Classes of AI
 
