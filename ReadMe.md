@@ -10,9 +10,15 @@ The AI [Zettelkasten](https://de.wikipedia.org/wiki/Zettelkasten) in our GitLab 
 
 I want to become an AI/KI/MLOps Poweruser, Solutionbuilder and get a foundational Understanmding of the technology enabling all of it.
 
+## Suboages of Note
+
+- [My Learning Plan for 2024](LearnResources/Learning_Plan-AI_2024_-_Falko_Sieveridng.md)
+- [The Resource Registry of AI/KI/MLOps](resource_registry.md)
+
 ## Classes of AI
 
 - Artificial General Intelligence (AGI).
+- [ ] Add other Classes of AI.
 
 ## ML techniques
 
@@ -71,3 +77,4 @@ ML test sentence (All letters present) `The quick brown fox jumps over the lazy 
 
 - Domain-Specific Large Vision Models (LVMs)
 - Large Language Models (LLM)
+- [ ] Add other classes of Models
