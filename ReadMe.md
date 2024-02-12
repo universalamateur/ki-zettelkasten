@@ -7,6 +7,7 @@ The AI [Zettelkasten](https://de.wikipedia.org/wiki/Zettelkasten) in our GitLab 
 > ML is the System 1 of your brain if you follow "Thinking SLow and Fast" of Daniel K.. If a human can solve the taks within a few seconds or fast, you will be able to automise this with ML and supervised learning.
 
 ## Classes of AI
+
 - Artificial General Intelligence (AGI).
 
 ## ML techniques
@@ -62,7 +63,7 @@ ML test sentence (All letters present) `The quick brown fox jumps over the lazy 
 - Unstructured data (images, audio, text) - fast to categorize, good ML use case
 - Structured data - More complex, but much more valuable
 
-# Classes of Models
+## Classes of Models
 
 - Domain-Specific Large Vision Models (LVMs)
 - Large Language Models (LLM)
