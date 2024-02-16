@@ -34,6 +34,7 @@ A collection of Links first with short descriptions and later classified in sepe
 - **[How I Made AI Assistants Do My Work For Me: CrewAI](https://www.youtube.com/watch?v=kJvXT25LkwA)**: A video tutorial on utilizing AI assistants for work automation via CrewAI. **User Impact**: Poweruser, Solutionbuilder  **Value**: High for those interested in practical AI applications for productivity.
 - **[You need to learn AI in 2024! (And here is your roadmap)](https://www.youtube.com/watch?v=x1TqLcz_ug0)**: An educational video offering a roadmap for learning AI technologies in 2024. **User Impact**: Foundational Understanding to Poweruser. **Value**: High for beginners or those looking to deepen their AI knowledge.
 - **[Economist Tyler Cowen on How ChatGPT Is Changing Your Job](https://www.youtube.com/watch?v=5JZtPE8LU-4)**: A discussion with Tyler Cowen about the transformative effects of ChatGPT and AI on the workforce. **User Impact**: Poweruser. **Value**: Insightful for professionals and anyone interested in the future of work and AI's role in it.
+- **[Replace Github Copilot with a Local LLM](https://www.youtube.com/watch?v=F1bXfnrzAxM)**: A tutorial video on configuring a local LLM for coding assistance, offering an alternative to GitHub Copilot. **Category**: Video. **User Impact**: Poweruser, Solutionbuilder. **Value**: High for developers seeking more control over their AI-assisted coding tools
 
 ## GitLab Specific
 
