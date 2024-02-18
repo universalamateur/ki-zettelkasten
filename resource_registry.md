@@ -19,6 +19,7 @@ A collection of Links first with short descriptions and later classified in sepe
 - **[Replit](https://replit.com/)**: An online IDE supporting collaborative coding in multiple languages. **User Impact**: Solutionbuilder, Poweruser. **Value**: High for developers, educators, and learners for ease of coding and collaboration.
 - **[langchain-ai/langchain on GitHub](https://github.com/langchain-ai/langchain)**: A project dedicated to creating context-aware reasoning applications, enhancing AI's interaction and understanding. **User Impact**: Solutionbuilder. **Value**: High for developers aiming to advance AI's reasoning capabilities.
 - **[jsoncrack.com by AykutSarac on GitHub](https://github.com/AykutSarac/jsoncrack.com)**: Open-source app for visualizing data formats into interactive graphs, enhancing data analysis and understanding. **User Impact**: Solutionbuilder. **Value**: High for developers and data scientists engaged in data analysis.
+- **[Jan.ai](https://jan.ai)**: An open-source, offline alternative to ChatGPT that aims to enhance productivity with a customizable AI assistant for your desktop. **User Impact**: Solutionbuilder. **Value**: High for those seeking privacy-focused, customizable AI solutions.
 
 ## **Category**: Article to Read
 
