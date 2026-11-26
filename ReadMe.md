@@ -1,5 +1,9 @@
 # KI Zettelkasten
 
+![Project logo](./logo.png)
+
+[Lead repository on GitLab](https://gitlab.com/universalamateur1/ki_ai/ki-zettelkasten)
+
 The AI [Zettelkasten](https://de.wikipedia.org/wiki/Zettelkasten) in our GitLab group serves as a central repository for all permanent notes, personal journals and planning issues related to my AI projects. It's a dynamic and interconnected system that uses AI to organise and connect ideas, fostering deeper understanding and innovative solutions. This digital archive not only stores valuable information, but also intelligently suggests connections and insights, enhancing the creative process of AI experimentation. It's an essential tool for documenting progress, brainstorming and strategising, ensuring a cohesive and efficient workflow in our AI explorations.
 
 - What can ML help with?
